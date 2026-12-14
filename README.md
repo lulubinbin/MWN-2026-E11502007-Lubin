@@ -60,7 +60,7 @@ have an LLM review it, and commit the feedback.
 - Submissions:
   - [x] [Study Note](https://github.com/lulubinbin/MWN-2026-E11502007-Lubin/blob/main/A3%20%E2%80%94%20Literature%20Review/studyNote.md) — per paper: problem / importance / challenges, system model (environment, I/Ps, O/Ps, metrics), experimental settings for ns-3
   - [x] Rehearsal Presentation: [Recording](https://drive.google.com/drive/folders/1UEizD8VzQ8R4Dr1zPnucRUpc7b-yBIus?usp=sharing), [Feedback](https://github.com/lulubinbin/MWN-2026-E11502007-Lubin/blob/main/A3%20%E2%80%94%20Literature%20Review/LLM%20feedback.png)
-  - [ ] [Peer Review](https://forms.gle/eGE2JJgjXpCXwqfq7)
+  - [x] [Peer Review](https://forms.gle/eGE2JJgjXpCXwqfq7)
 
 ### A4 — Baseline Reproduction
 
@@ -70,14 +70,14 @@ have an LLM review it, and commit the feedback.
   - [x] [Source code for simulation and analysis](https://github.com/lulubinbin/MWN-2026-E11502007-Lubin/tree/main/A4%20%E2%80%94%20Baseline%20Reproduction/sourceCode)
   - [x] [Numerical results](https://github.com/lulubinbin/MWN-2026-E11502007-Lubin/blob/main/A4%20%E2%80%94%20Baseline%20Reproduction/studyNote.md)
   - [x] Rehearsal Presentation: [Recording](https://drive.google.com/drive/folders/1UvywIr296gh8ArAS3UF_wvArCKOd-MTD?usp=sharing), [LLM feedback](https://github.com/lulubinbin/MWN-2026-E11502007-Lubin/blob/main/A4%20%E2%80%94%20Baseline%20Reproduction/presentationFeedback.png)
-  - [ ] [Peer Review](https://forms.gle/eGE2JJgjXpCXwqfq7)
+  - [x] [Peer Review](https://forms.gle/eGE2JJgjXpCXwqfq7)
 
 ### Final Project — Your Modification
 
 - [Assignment Information](https://github.com/bmw-ece-ntust/multimedia-wireless-network?tab=readme-ov-file#final-project--your-modification)
 - Submissions:
-  - [ ] [Final Report](path to your report.md) — problem, related work, system model, ns-3 setup, baseline, your modification, results, limitations
-  - [ ] [Flowchart + source code](path to your src/) for the modification
-  - [ ] [Results vs. baseline](path to specific section in your report)
-  - [ ] [Rehearsal Presentation](path to recording + LLM feedback)
+  - [x] [Final Report](https://github.com/lulubinbin/MWN-2026-E11502007-Lubin/blob/main/FINAL%20-%20IEEE%20802.11e%20EDCA%20throughput%20vs.%20number%20of%20stations%2C%20with%20load-adaptive%20EDCA%20parameters/report.md) — problem, related work, system model, ns-3 setup, baseline, your modification, results, limitations
+  - [x] [Source code](https://github.com/lulubinbin/MWN-2026-E11502007-Lubin/tree/main/FINAL%20-%20IEEE%20802.11e%20EDCA%20throughput%20vs.%20number%20of%20stations%2C%20with%20load-adaptive%20EDCA%20parameters/sourceCode) for the modification
+  - [x] [Results vs. baseline](https://github.com/lulubinbin/MWN-2026-E11502007-Lubin/tree/main/FINAL%20-%20IEEE%20802.11e%20EDCA%20throughput%20vs.%20number%20of%20stations%2C%20with%20load-adaptive%20EDCA%20parameters/sourceCode)
+  - [x] [Rehearsal Presentation](path to recording + LLM feedback)
   - [ ] [Peer Review](https://forms.gle/eGE2JJgjXpCXwqfq7)
