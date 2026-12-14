@@ -79,5 +79,5 @@ have an LLM review it, and commit the feedback.
   - [x] [Final Report](https://github.com/lulubinbin/MWN-2026-E11502007-Lubin/blob/main/FINAL%20-%20IEEE%20802.11e%20EDCA%20throughput%20vs.%20number%20of%20stations%2C%20with%20load-adaptive%20EDCA%20parameters/report.md) — problem, related work, system model, ns-3 setup, baseline, your modification, results, limitations
   - [x] [Source code](https://github.com/lulubinbin/MWN-2026-E11502007-Lubin/tree/main/FINAL%20-%20IEEE%20802.11e%20EDCA%20throughput%20vs.%20number%20of%20stations%2C%20with%20load-adaptive%20EDCA%20parameters/sourceCode) for the modification
   - [x] [Results vs. baseline](https://github.com/lulubinbin/MWN-2026-E11502007-Lubin/blob/main/FINAL%20-%20IEEE%20802.11e%20EDCA%20throughput%20vs.%20number%20of%20stations%2C%20with%20load-adaptive%20EDCA%20parameters/report.md#6-results-baseline-vs-load-adaptive-edca)
-  - [x] [Rehearsal Presentation](path to recording + LLM feedback)
+  - [x] Rehearsal Presentation: [Recording](https://drive.google.com/file/d/19LDUPUknKm1ZTpE6lTccmqBeibZHQOsE/view?usp=sharing) + [LLM feedback](https://github.com/lulubinbin/MWN-2026-E11502007-Lubin/blob/main/FINAL%20-%20IEEE%20802.11e%20EDCA%20throughput%20vs.%20number%20of%20stations%2C%20with%20load-adaptive%20EDCA%20parameters/LLM_Feedback.png)
   - [ ] [Peer Review](https://forms.gle/eGE2JJgjXpCXwqfq7)
